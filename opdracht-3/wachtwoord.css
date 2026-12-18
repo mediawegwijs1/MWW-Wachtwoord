@@ -104,7 +104,7 @@ body.typing main { padding-top: 30px; }
 }
 
 .mascot-wrap { flex: none; width: 130px; }
-.mascot { width: 100%; height: auto; display: block; transition: transform .3s; }
+.mascot { width: 100%; height: auto; display: block; overflow: visible; transition: transform .3s; }
 .mascot .shackle { stroke: #9a93c9; transition: transform .4s; transform-origin: 90px 62px; }
 .mascot .body { fill: #c9c3ee; transition: fill .3s; }
 .mascot .cheek { fill: #ff9ec7; opacity: .7; }
