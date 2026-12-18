@@ -119,9 +119,10 @@ body.typing main { padding-top: 30px; }
 .result[data-level="2"] .mascot .body { fill: var(--lvl-2); }
 .result[data-level="3"] .mascot .body { fill: var(--lvl-3); }
 .result[data-level="4"] .mascot .body { fill: var(--lvl-4); }
-/* Zwak wachtwoord: slot staat open en trilt */
-.result[data-level="0"] .mascot .shackle,
-.result[data-level="1"] .mascot .shackle { transform: rotate(25deg) translateY(-6px); }
+/* Beugel gaat stap voor stap dicht: wijd open → half open → bijna dicht → dicht */
+.result[data-level="0"] .mascot .shackle { transform: rotate(25deg) translateY(-6px); }
+.result[data-level="1"] .mascot .shackle { transform: rotate(12deg) translateY(-10px); }
+.result[data-level="2"] .mascot .shackle { transform: translateY(-12px); }
 .result[data-level="0"] .mascot { animation: shake .5s ease-in-out infinite; }
 .result[data-level="4"] .mascot { animation: bounce 1.2s ease-in-out infinite; }
 
